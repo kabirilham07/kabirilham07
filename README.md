@@ -1,4 +1,22 @@
-## Hi there 👋
+# Hi, I'm Ilham Kabir 👋
+
+HSC Student at Chattogram Cantonment Public College (CCPC) | Aspiring Mechanical & Aerospace Engineer | Founder of Sciver
+
+Welcome to my GitHub. Here is what I am building and sharing in this archive:
+
+---
+
+### 📂 Projects & Repositories
+- **Smart Soil-Moisture Plant Irrigation System (Arduino):** Automated watering prototype using soil-moisture sensors, relays, and C++ microcontroller logic.
+- **Anti-Drowsiness Driver Eye-Blink Alarm Glasses (Arduino):** Wearable IR-sensor safety system designed to detect prolonged eye closure and alert drivers.
+-  **Project BAS (Bangladesh Aquatic Shield):** 3D CAD assembly, system architecture, and hydrodynamic/mass-balance simulation scripts for an autonomous river plastic-interception concept.
+- **Aerospace & Automotive Research Code:** Python simulation scripts, aerodynamic/vehicle performance calculations, and engineering data supporting my research preprints.
+-  **Sciver Web Platform:** A  public health web app and carrier-risk tool for thalassemia awareness in Bangladesh.
+
+---
+
+📍 **Chattogram, Bangladesh**
+
 
 <!--
 **kabirilham07/kabirilham07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
