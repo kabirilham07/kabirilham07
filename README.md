@@ -1,6 +1,6 @@
 # Hi, I'm Ilham Kabir 👋
 
-HSC Student at Chattogram Cantonment Public College (CCPC) | Aspiring Mechanical & Aerospace Engineer | Founder of Sciver
+HSC Student at Chattogram Cantonment Public College (CCPC) | Founder of Sciver| With a view to uniting theory with hands-on practice, I work on original research, inventive engineering, and stubborn problems,aiming to solve sufferings of people.
 
 Welcome to my GitHub. Here is what I am building and sharing in this archive:
 
